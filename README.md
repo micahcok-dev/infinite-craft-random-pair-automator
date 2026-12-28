@@ -46,3 +46,7 @@ Found a bug or have an improvement idea? Open an issue in this GitHub repository
 ## Disclaimer
 
 This project is provided for experimentation and educational purposes. Use it at your own discretion.
+
+## Play Infinite Craft
+
+https://neal.fun/infinite-craft/
