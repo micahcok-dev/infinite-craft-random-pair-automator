@@ -49,4 +49,4 @@ This project is provided for experimentation and educational purposes. Use it at
 
 ## Play Infinite Craft
 
-https://neal.fun/infinite-craft/
+[Click here to play Infinite Craft](https://neal.fun/infinite-craft/)
