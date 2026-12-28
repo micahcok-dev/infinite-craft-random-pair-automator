@@ -37,7 +37,7 @@ Some features, including automatic recovery and canvas detection, still need tes
 - Keep the browser tab open while the automation is running.
 - Use the Stop button to stop the automation.
 - Review the source code before installing.
-- You may need to get an auto clicker to click somewhere that does not interfere with the random pair automator so your computer does not go into sleep mode
+- You may need to get an auto clicker to click somewhere that does not interfere with the random pair automator so your computer does not go into sleep mode.
 
 ## Feedback and Issues
 
